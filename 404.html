@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="tr">
   <head>
-    <meta name="robots" content="noindex, nofollow" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Akdeniz Temizlik Ürünleri | Tek Kullanımlık Hijyen & Sarf Malzemeleri Toptan Tedarik</title>
@@ -14,12 +13,11 @@
     <meta name="geo.position" content="41.0456;28.8953" />
     <meta name="ICBM" content="41.0456, 28.8953" />
     <meta name="geo.country" content="TR" />
-    <meta name="language" content="Turkish" />
     <meta name="author" content="Hakan Sarıalioğlu" />
     <meta name="publisher" content="Akdeniz Temizlik Ürünleri" />
     <meta name="copyright" content="Akdeniz Temizlik Ürünleri (Kuruluş 2001)" />
     <meta name="distribution" content="Global" />
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="robots" content="noindex, nofollow" />
 
     <!-- Open Graph -->
     <meta property="og:title" content="Akdeniz Temizlik Ürünleri | Tek Kullanımlık Hijyen & Sarf Malzemeleri" />
@@ -41,14 +39,8 @@
     <link rel="apple-touch-icon" href="/akdeniz-onizleme/apple-touch-icon.png" />
     <meta name="theme-color" content="#102338" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Yazı tipleri sayfanın açılmasını bekletmez (media=print hilesi). -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" /></noscript>
-    <!-- Arapça yazı tipi: sadece /ar sayfalarında açılır (prerender + LanguageContext disabled'ı kaldırır). -->
-    <link id="font-ar" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" media="print" onload="this.media='all'" disabled />
+    <!-- Yazı tipleri sitenin kendi içinden (src/fonts.css). Ana yazı tipi önden yüklenir; Arapça sayfalarda prerender Cairo'ya çevirir. -->
+    <link id="font-preload" rel="preload" as="font" type="font/woff2" href="/akdeniz-onizleme/fonts/plus-jakarta-sans-latin.woff2" crossorigin />
 
     <!-- Tema ön yükleme -->
     <script>
@@ -67,11 +59,11 @@
     </script>
 
     <!-- Yapılandırılmış veri (Schema.org JSON-LD) -->
-    <script type="module" crossorigin src="/akdeniz-onizleme/assets/index-DUpTCazz.js"></script>
-    <link rel="stylesheet" crossorigin href="/akdeniz-onizleme/assets/index-BxmS4yf2.css">
+    <script type="module" crossorigin src="/akdeniz-onizleme/assets/index-DloA7L9y.js"></script>
+    <link rel="stylesheet" crossorigin href="/akdeniz-onizleme/assets/index-VfrWYB3x.css">
   </head>
   <body class="bg-[#F8FAFC] dark:bg-[#0B132B] text-[#102338] dark:text-slate-100 antialiased selection:bg-[#0072C6]/20 selection:text-[#102338] dark:selection:text-white transition-colors duration-200">
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
 
