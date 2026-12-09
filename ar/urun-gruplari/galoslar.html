@@ -43,7 +43,12 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <!-- Yazı tipleri sayfanın açılmasını bekletmez (media=print hilesi). -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" /></noscript>
+    <!-- Arapça yazı tipi: sadece /ar sayfalarında açılır (prerender + LanguageContext disabled'ı kaldırır). -->
+    <link id="font-ar" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" media="print" onload="this.media='all'" />
 
     <!-- Tema ön yükleme -->
     <script>
@@ -62,8 +67,8 @@
     </script>
 
     <!-- Yapılandırılmış veri (Schema.org JSON-LD) -->
-    <script type="module" crossorigin src="/akdeniz-onizleme/assets/index-C4pccflX.js"></script>
-    <link rel="stylesheet" crossorigin href="/akdeniz-onizleme/assets/index--mb3Q62n.css">
+    <script type="module" crossorigin src="/akdeniz-onizleme/assets/index-wfQWQl_-.js"></script>
+    <link rel="stylesheet" crossorigin href="/akdeniz-onizleme/assets/index-BxmS4yf2.css">
       <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://akdeniztemizlik.com/#organization","name":"Akdeniz Temizlik Ürünleri"},{"@type":"CollectionPage","@id":"https://akdeniztemizlik.com/ar/urun-gruplari/galoslar#page","name":"أغطية أحذية للاستخدام مرة واحدة","url":"https://akdeniztemizlik.com/ar/urun-gruplari/galoslar","inLanguage":"ar","isPartOf":{"@type":"WebSite","name":"Akdeniz Temizlik Ürünleri","url":"https://akdeniztemizlik.com"},"mainEntity":{"@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"name":"غطاء حذاء أبيض من القماش غير المنسوج (39-40 سم × 13-14 سم)","image":"https://akdeniztemizlik.com/images/galos_nonwoven_white_1794212257077.jpg"},{"@type":"ListItem","position":2,"name":"غطاء حذاء أزرق من القماش غير المنسوج"},{"@type":"ListItem","position":3,"name":"غطاء حذاء أزرق من البولي إيثيلين (قياسي، 39-40 سم × 11-12 سم)","image":"https://akdeniztemizlik.com/images/galos_polyethylene_blue_1794212258425.jpg"},{"@type":"ListItem","position":4,"name":"غطاء حذاء أزرق من البولي إيثيلين (حافة مطاطية مزدوجة)"},{"@type":"ListItem","position":5,"name":"غطاء حذاء أزرق من البولي إيثيلين (جودة سميكة جداً)"},{"@type":"ListItem","position":6,"name":"غطاء حذاء طويل (بوت) CPE مقاوم للماء بنعل مانع للانزلاق"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://akdeniztemizlik.com/ar"},{"@type":"ListItem","position":2,"name":"مجموعات المنتجات","item":"https://akdeniztemizlik.com/ar/urun-gruplari"},{"@type":"ListItem","position":3,"name":"أغطية أحذية للاستخدام مرة واحدة","item":"https://akdeniztemizlik.com/ar/urun-gruplari/galoslar"}]}]}</script>
       <link rel="canonical" href="https://akdeniztemizlik.com/ar/urun-gruplari/galoslar" />
     <link rel="alternate" hreflang="tr" href="https://akdeniztemizlik.com/tr/urun-gruplari/galoslar" />

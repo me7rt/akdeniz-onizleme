@@ -43,7 +43,12 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <!-- Yazı tipleri sayfanın açılmasını bekletmez (media=print hilesi). -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" /></noscript>
+    <!-- Arapça yazı tipi: sadece /ar sayfalarında açılır (prerender + LanguageContext disabled'ı kaldırır). -->
+    <link id="font-ar" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" media="print" onload="this.media='all'" disabled />
 
     <!-- Tema ön yükleme -->
     <script>
@@ -62,8 +67,8 @@
     </script>
 
     <!-- Yapılandırılmış veri (Schema.org JSON-LD) -->
-    <script type="module" crossorigin src="/akdeniz-onizleme/assets/index-C4pccflX.js"></script>
-    <link rel="stylesheet" crossorigin href="/akdeniz-onizleme/assets/index--mb3Q62n.css">
+    <script type="module" crossorigin src="/akdeniz-onizleme/assets/index-wfQWQl_-.js"></script>
+    <link rel="stylesheet" crossorigin href="/akdeniz-onizleme/assets/index-BxmS4yf2.css">
       <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://akdeniztemizlik.com/#organization","name":"Akdeniz Temizlik Ürünleri"},{"@type":"CollectionPage","@id":"https://akdeniztemizlik.com/en/urun-gruplari/eldivenler#page","name":"Disposable Gloves","url":"https://akdeniztemizlik.com/en/urun-gruplari/eldivenler","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Akdeniz Temizlik Ürünleri","url":"https://akdeniztemizlik.com"},"mainEntity":{"@type":"ItemList","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"name":"Blue Powder-Free Nitrile Gloves (Size: S / M / L)","image":"https://akdeniztemizlik.com/images/mavi-nitril-eldiven.jpg"},{"@type":"ListItem","position":2,"name":"Black Powder-Free Nitrile Gloves"},{"@type":"ListItem","position":3,"name":"White Powdered Latex Gloves (Size: S / M / L)","image":"https://akdeniztemizlik.com/images/beyaz-lateks-eldiven.jpg"},{"@type":"ListItem","position":4,"name":"White Powder-Free Latex Gloves (Size: S / M / L)","image":"https://akdeniztemizlik.com/images/beyaz-lateks-eldiven.jpg"},{"@type":"ListItem","position":5,"name":"Shoulder-Length Elastic Veterinary Gloves (Standard one size (approx. 90 cm long))","image":"https://akdeniztemizlik.com/images/veteriner-eldiven.jpg"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://akdeniztemizlik.com/en"},{"@type":"ListItem","position":2,"name":"Product Groups","item":"https://akdeniztemizlik.com/en/urun-gruplari"},{"@type":"ListItem","position":3,"name":"Disposable Gloves","item":"https://akdeniztemizlik.com/en/urun-gruplari/eldivenler"}]}]}</script>
       <link rel="canonical" href="https://akdeniztemizlik.com/en/urun-gruplari/eldivenler" />
     <link rel="alternate" hreflang="tr" href="https://akdeniztemizlik.com/tr/urun-gruplari/eldivenler" />
