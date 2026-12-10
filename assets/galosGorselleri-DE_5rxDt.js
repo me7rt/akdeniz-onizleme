@@ -1,0 +1,1 @@
+var e={telaBeyaz:`/akdeniz-onizleme/images/galos_nonwoven_white_1794212257077.jpg`,telaMavi:void 0,peStandart:`/akdeniz-onizleme/images/galos_polyethylene_blue_1794212258425.jpg`,peCiftTel:void 0,peEkstraKalin:void 0,cpeBot:void 0,kaydirmaz:`/akdeniz-onizleme/images/catalog_overshoes_galos_1794062620185.jpg`};export{e as t};
