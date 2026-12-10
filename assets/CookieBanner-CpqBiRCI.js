@@ -1,1 +1,0 @@
-import{n as e,t}from"./jsx-runtime-DyZJNswf.js";import{d as n,n as r}from"./index-DyYQMQt8.js";e(),t();var i=({onOpenPolicy:e})=>{let{lang:t}=n();return r(),null};export{i as CookieBanner};
